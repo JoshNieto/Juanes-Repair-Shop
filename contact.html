@@ -1,47 +1,88 @@
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
 <head>
-    <title>Jaunes Auto Service: Contact</title>
     <meta charset="utf-8">
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact Juanes Auto Service in Gulfport, Mississippi, or request an appointment.">
+    <title>Contact &amp; Appointments | Juanes Auto Service</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
-
-        <header>
-            <h1>Juanes Auto Service</h1>
-        </header>
-
-<nav>
-        <ul>
-            <p>
-                <a href="index.html">Home</a> &nbsp; &#9838; &nbsp;
-                <a href="contact.html">Contact</a> 
-        </ul>
-</nav>
-
-<main>
-    <div id="contact">
-      <h2>CONTACT JUANE'S AUTO SERVICE IN GULFPORT</h2>
-      <p>Phone Number: (228) 328-8008</p>
-      <p>Email: <a href="mailto:Juanesautoservice@gmail.com">Juanesautoservice@gmail.com</a></p>
-      <p>We are located at: 1920 28th St, Gulfport, MS 39501</p>
-    <iframe 
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d215.1140828884153!2d-89.08615955269038!3d30.384317560839637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x889c17ef7b50d52d%3A0xb0c62c47153c5492!2sjuanes%20auto%20service!5e0!3m2!1sen!2sus!4v1797894133763!5m2!1sen!2sus"
-      width="600" 
-      height="450" 
-      style="border:0;" 
-      allowfullscreen="" 
-      loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
-      
-    </iframe>
-  </div>
-</main> 
-
-<footer>
-    <p>&copy; Copyright 2026. All Rights Reserved.</p>
-    <p><a href="mailto:Juanesautoservice@gmail.com">Juanesautoservice@gmail.com</a></p>
-</footer>
-    
+    <header class="site-header">
+        <h1>Juanes Auto Service</h1>
+        <p>Auto repair you can count on</p>
+    </header>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="contact.html" aria-current="page">Contact &amp; Appointments</a>
+    </nav>
+    <main>
+        <section class="intro">
+            <p class="eyebrow">We’re here to help</p>
+            <h2>Contact us or request an appointment</h2>
+            <p>Send us your details and preferred time. We’ll follow up to confirm availability; your requested appointment is not confirmed until we contact you.</p>
+        </section>
+        <div class="contact-layout">
+            <section class="contact-copy" aria-labelledby="contact-details-heading">
+                <h3 id="contact-details-heading">Visit or call</h3>
+                <p><strong>Phone:</strong> <a href="tel:+12283288008">(228) 328-8008</a></p>
+                <p><strong>Email:</strong> <a href="mailto:Juanesautoservice@gmail.com">Juanesautoservice@gmail.com</a></p>
+                <p><strong>Address:</strong> 1920 28th St, Gulfport, MS 39501</p>
+                <iframe
+                    class="map-frame"
+                    title="Map showing Juanes Auto Service in Gulfport, Mississippi"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d215.1140828884153!2d-89.08615955269038!3d30.384317560839637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x889c17ef7b50d52d%3A0xb0c62c47153c5492!2sjuanes%20auto%20service!5e0!3m2!1sen!2sus!4v1797894133763!5m2!1sen!2sus"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </section>
+            <section class="contact-form" aria-labelledby="appointment-heading">
+                <h3 id="appointment-heading">Appointment request</h3>
+                <form action="mailto:Juanesautoservice@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="name">Name *</label>
+                            <input id="name" name="Name" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone *</label>
+                            <input id="phone" name="Phone" type="tel" autocomplete="tel" required>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="email">Email *</label>
+                            <input id="email" name="Email" type="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="vehicle">Vehicle</label>
+                            <input id="vehicle" name="Vehicle" placeholder="Year, make, and model">
+                        </div>
+                        <div class="form-field">
+                            <label for="service">Service needed *</label>
+                            <input id="service" name="Service requested" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="date">Preferred date *</label>
+                            <input id="date" name="Preferred date" type="date" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="time">Preferred time *</label>
+                            <input id="time" name="Preferred time" type="time" required>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="message">Additional details</label>
+                            <textarea id="message" name="Additional details" placeholder="Tell us a little more about what your vehicle needs."></textarea>
+                        </div>
+                    </div>
+                    <p class="form-note">Submitting opens your email app with your request. Please call us if you don’t have an email app set up.</p>
+                    <button class="button" type="submit">Send appointment request</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; Copyright 2026 Juanes Auto Service.</p>
+        <p><a href="mailto:Juanesautoservice@gmail.com">Juanesautoservice@gmail.com</a></p>
+    </footer>
 </body>
 </html> 
