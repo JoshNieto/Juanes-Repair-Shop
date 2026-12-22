@@ -1,4 +1,5 @@
 :root {
+  /* Global theme: enables the light browser controls and defines reusable colors, widths, and the base font. */
   color-scheme: light;
   --color-black: #111;
   --color-white: #fff;
@@ -10,10 +11,12 @@
 }
 
 * {
+  /* Universal sizing: includes padding and borders inside every element's declared width. */
   box-sizing: border-box;
 }
 
 body {
+  /* Page defaults: sets a minimum mobile width, removes browser margin, and applies the base text and background styles. */
   min-width: 320px;
   margin: 0;
   color: var(--color-black);
@@ -22,10 +25,12 @@ body {
 }
 
 a {
+  /* Links inherit the surrounding text color. */
   color: inherit;
 }
 
 a:hover {
+  /* Link hover: makes underlines thicker and adds a little more spacing below the text. */
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -35,11 +40,13 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 button:focus-visible {
+  /* Keyboard focus: gives interactive elements a visible outline for accessibility. */
   outline: 3px solid #777;
   outline-offset: 3px;
 }
 
 .site-header {
+  /* Header: adds spacing, uses white text on black, and centers its content. */
   padding: 2.5rem 1.5rem 2rem;
   color: var(--color-white);
   background: var(--color-black);
@@ -47,6 +54,7 @@ button:focus-visible {
 }
 
 .site-header h1 {
+  /* Header title: removes extra margin and scales the font responsively. */
   margin: 0;
   font-size: clamp(2rem, 5vw, 3.25rem);
   letter-spacing: 0.04em;
@@ -54,6 +62,7 @@ button:focus-visible {
 }
 
 .site-header p {
+  /* Header subtitle: adds top spacing and uses uppercase light-gray text. */
   margin: 0.6rem 0 0;
   color: #d0d0d0;
   font-size: 0.95rem;
@@ -62,12 +71,14 @@ button:focus-visible {
 }
 
 .site-nav {
+  /* Navigation bar: adds padding, uses a dark background, and centers the links. */
   padding: 0.85rem 1rem;
   background: #242424;
   text-align: center;
 }
 
 .site-nav a {
+  /* Navigation links: align horizontally with padding, use white bold text, and remove underlines. */
   display: inline-block;
   padding: 0.35rem 1rem;
   color: var(--color-white);
@@ -76,11 +87,13 @@ button:focus-visible {
 }
 
 .site-nav a[aria-current="page"] {
+  /* Active navigation link: adds an underline beneath the current page. */
   text-decoration: underline;
   text-underline-offset: 5px;
 }
 
 main {
+  /* Main content: constrains its width, reserves minimum page height, centers it, and adds vertical spacing. */
   width: min(var(--content-width), calc(100% - 2rem));
   min-height: 55vh;
   margin: 0 auto;
@@ -88,12 +101,14 @@ main {
 }
 
 .intro {
+  /* Intro section: limits its width, centers itself, and centers its text. */
   max-width: 780px;
   margin: 0 auto;
   text-align: center;
 }
 
 .eyebrow {
+  /* Eyebrow text: adds spacing and uses small, bold, uppercase gray text. */
   margin: 0 0 0.5rem;
   color: var(--color-gray);
   font-size: 0.8rem;
@@ -103,6 +118,7 @@ main {
 }
 
 h2 {
+  /* Section headings: remove browser top margin, add bottom spacing, and scale responsively. */
   margin: 0 0 1rem;
   font-size: clamp(1.7rem, 4vw, 2.5rem);
   line-height: 1.2;
@@ -110,10 +126,12 @@ h2 {
 
 .intro p,
 .contact-copy p {
+  /* Intro and contact copy: increase paragraph text size for readability. */
   font-size: 1.05rem;
 }
 
 .contact-layout {
+  /* Contact layout: creates two responsive grid columns with a large adjustable gap. */
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: clamp(2rem, 6vw, 5rem);
@@ -123,6 +141,7 @@ h2 {
 
 .contact-copy,
 .contact-form {
+  /* Contact panels: add responsive padding, a border, and a white card background. */
   padding: clamp(1.25rem, 4vw, 2rem);
   border: 1px solid var(--color-line);
   background: var(--color-white);
@@ -130,19 +149,23 @@ h2 {
 
 .contact-copy h3,
 .contact-form h3 {
+  /* Contact panel headings: remove top margin and add bottom spacing. */
   margin: 0 0 1rem;
   font-size: 1.35rem;
 }
 
 .contact-copy p {
+  /* Contact copy paragraphs: add small vertical spacing. */
   margin: 0.6rem 0;
 }
 
 .contact-copy a {
+  /* Contact links: allow long email or URL text to wrap safely. */
   overflow-wrap: anywhere;
 }
 
 .map-frame {
+  /* Map frame: makes the embedded map fill the panel and sets a minimum height; no map tint is applied. */
   display: block;
   width: 100%;
   min-height: 280px;
@@ -151,21 +174,25 @@ h2 {
 }
 
 .form-grid {
+  /* Form grid: creates two equal columns with a consistent gap. */
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
 .form-field {
+  /* Form field: stacks each label and control vertically with small spacing. */
   display: grid;
   gap: 0.35rem;
 }
 
 .form-field--full {
+  /* Full-width field: spans the form grid across both columns. */
   grid-column: 1 / -1;
 }
 
 .form-field label {
+  /* Field labels: use slightly small, bold text. */
   font-size: 0.9rem;
   font-weight: 700;
 }
@@ -173,6 +200,7 @@ h2 {
 .form-field input,
 .form-field select,
 .form-field textarea {
+  /* Form controls: make them full width and consistent in size, border, font, and background. */
   width: 100%;
   min-height: 46px;
   padding: 0.65rem 0.75rem;
@@ -184,17 +212,20 @@ h2 {
 }
 
 .form-field textarea {
+  /* Textarea: gives extra height and allows only vertical resizing. */
   min-height: 130px;
   resize: vertical;
 }
 
 .form-note {
+  /* Form note: adds spacing and uses small gray text. */
   margin: 1rem 0;
   color: var(--color-gray);
   font-size: 0.88rem;
 }
 
 .button {
+  /* Button: sets minimum size, spacing, colors, font weight, and pointer behavior. */
   min-height: 48px;
   padding: 0.7rem 1.4rem;
   border: 2px solid var(--color-black);
@@ -206,11 +237,13 @@ h2 {
 }
 
 .button:hover {
+  /* Button hover: swaps the text and background colors to show an inverse black-and-white state. */
   color: var(--color-black);
   background: var(--color-white);
 }
 
 .site-footer {
+  /* Footer: adds spacing, uses light text on black, and centers its content. */
   padding: 1.5rem 1rem;
   color: #e6e6e6;
   background: var(--color-black);
@@ -218,21 +251,27 @@ h2 {
 }
 
 .site-footer p {
+  /* Footer paragraphs: add small vertical spacing. */
   margin: 0.25rem;
 }
 
+/* Medium-screen media query: at 720px and below, stack the contact copy and form vertically. */
 @media (max-width: 720px) {
   .contact-layout {
+    /* Contact layout breakpoint: changes the two-column layout to one column. */
     grid-template-columns: 1fr;
   }
 }
 
+/* Small-screen media query: at 480px and below, stack form fields and reset the full-width field span. */
 @media (max-width: 480px) {
   .form-grid {
+    /* Form grid breakpoint: changes the two-column form into one column. */
     grid-template-columns: 1fr;
   }
 
   .form-field--full {
+    /* Full-width field breakpoint: restores normal single-column behavior instead of spanning both columns. */
     grid-column: auto;
   }
 }
